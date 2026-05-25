@@ -1,0 +1,14 @@
+services:
+  melbraids:
+    build: .
+    image: melbraids/site:latest
+    container_name: melbraids-site
+    restart: unless-stopped
+    ports:
+      - "8088:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://localhost/"]
+      interval: 30s
+      timeout: 3s
+      retries: 3
+      start_period: 5s

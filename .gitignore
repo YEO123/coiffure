@@ -1,0 +1,19 @@
+# OS / éditeurs
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python (outil de nettoyage d'images)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Docker - rien à ignorer (build context géré par .dockerignore)
